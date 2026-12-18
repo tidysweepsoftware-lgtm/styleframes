@@ -1,0 +1,53 @@
+# Third-Party Notices
+
+StyleFrames is produced by TidySweep Software. It includes or is built with the following third-party software.
+
+## FFmpeg
+
+StyleFrames includes `ffmpeg.exe` from FFmpeg 9.0.2 (Windows "full" build by gyan.dev), run as a separate program to read
+videos and save pictures. FFmpeg is licensed under the GNU General Public License version 3; the full licence text is
+included next to the app as `FFMPEG-LICENSE.txt`.
+
+- FFmpeg project and source code: https://ffmpeg.org/download.html
+- The exact build used, with its source and build configuration: https://www.gyan.dev/ffmpeg/builds/
+- FFmpeg is a trademark of Fabrice Bellard, originator of the FFmpeg project. StyleFrames is not affiliated with or endorsed
+  by the FFmpeg project.
+
+A copy of the corresponding FFmpeg source code is available on request from tidysweepsoftware@gmail.com for at least three
+years after the last distribution of this version.
+
+## Python and its standard library
+
+Python 3.12 (Python Software Foundation License).
+
+## Pillow
+
+Pillow 13.0 (MIT-CMU licence, the open source HPND licence), used to compare frames.
+
+## NumPy
+
+NumPy 2.5 (BSD-3-Clause, with parts under 0BSD, MIT, Zlib and CC0-1.0), used to measure frames.
+
+## The window
+
+pywebview 6.2 (BSD-3-Clause) with pythonnet 3.2 and clr_loader 0.3 (MIT), bottle 0.13 (MIT), proxy_tools 0.1 (MIT), cffi 2.1
+(MIT-0) and typing_extensions 4.16 (PSF-2.0). The pages are shown by Microsoft Edge WebView2, which is part of Windows; its
+loader files come with pywebview (Microsoft WebView2 SDK licence, BSD-style).
+
+## yt-dlp
+
+yt-dlp 2026.10.26 (The Unlicense), used to read captions and download videos from links the user pastes.
+
+## Speech
+
+For videos without captions, StyleFrames can use the voice tools that StoryForge installs. They are not part of StyleFrames.
+
+## PyInstaller
+
+The program is packaged with PyInstaller 6.22 (GPLv2 or later with the PyInstaller bootloader exception, which allows
+packaging programs under any licence). No PyInstaller source is part of StyleFrames itself.
+
+## Videos and pictures
+
+StyleFrames only processes the videos the user selects. Pictures taken from a video remain subject to the rights of the
+video's owner; users are responsible for having the right to use the videos and pictures, including for AI training.

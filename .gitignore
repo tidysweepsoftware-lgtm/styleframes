@@ -1,0 +1,19 @@
+# builds and tools
+.venv/
+__pycache__/
+build/
+dist/
+dist-onefile/
+dist-setup/
+*.log
+# FFmpeg is added by hand, see README
+vendor/
+# what the test window makes
+tests/work/
+# kept on our own PC
+old-versions/
+store-docs/
+store-listing/
+msix/
+make-release.ps1
+HANDOVER.md
